@@ -1,0 +1,15 @@
+target/
+*.jar
+.mvn/
+mvnw
+mvnw.cmd
+.git/
+.idea/
+.vscode/
+*.log
+Dockerfile
+.dockerignore
+build_*.log
+Error.txt
+FinalError.txt
+apache-maven-*/
